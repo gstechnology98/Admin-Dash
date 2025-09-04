@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Admin Dashboard Using HTML, CSS & JS || By Lokendra Bhat</title>
+	<!-- Custom CSS -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+
+	<!-- Montserrat Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- material Icons -->
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+	<div class="grid-containers">
+
+
+		<!-- Header Design -->
+		<header class="header">
+			<div class="menu-icon" onclick="openSidebar()">
+				<span class="material-icons-outlined">menu</span>
+			</div>
+			<div class="left">
+				<span class="material-icons-outlined">search</span>
+			</div>
+			<div class="theme-btn">
+				<span class="material-icons-outlined active">light_mode</span>
+				<span class="material-icons-outlined">dark_mode</span>
+			</div>
+			<div class="right">
+				<span class="material-icons-outlined">notifications</span>
+				<span class="material-icons-outlined">email</span>
+				<span class="material-icons-outlined">account_circle</span>
+			</div>
+		</header>
+		<!-- END OF HEADER Design -->
+
+
+		<!-- Sidebar Design Start-->
+		<aside id="asides">
+			<div class="sidebar-title">
+				<div class="sidebar-brand">
+					<span class="material-icons-outlined">inventory</span> Bhat jee Inventory
+				</div>
+				<span class="material-icons-outlined" onclick="closeSidebar()">close</span>
+			</div>
+
+			<ul class="sidebar-list">
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">dashboard</span> Dashboard
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">inventory_2</span> Products
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">fact_check</span> Inventory
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">add_shopping_cart</span> Purchase Order
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">shopping_cart</span> Sales Orders
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">poll</span> Reports
+				</li>
+				<li class="sidebar-list-item">
+					<span class="material-icons-outlined">settings</span> Settings
+				</li>
+			</ul>
+		</aside>
+		<!-- END OF ASIDEBAR Design -->
+
+
+		<!-- Main Design -->
+		<main class="main-containers">
+			<div class="main-title">
+				<p class="font-weight-bold">DASHBOARD</p>
+			</div>
+
+			<div class="main-cards">
+				<div class="card">
+					<div class="card-inner">
+						<p class="primary">PRODUCTS</p>
+						<span class="material-icons-outlined text-blue">inventory_2</span>
+					</div>
+					<span class="text-primary font-weight-bold">879</span>
+				</div>
+				<div class="card">
+					<div class="card-inner">
+						<p class="primary">PURCHES ORDERS</p>
+						<span class="material-icons-outlined text-orange">add_shopping_cart</span>
+					</div>
+					<span class="text-primary font-weight-bold">98</span>
+				</div>
+
+				<div class="card">
+					<div class="card-inner">
+						<p class="primary">SALES ORDERS</p>
+						<span class="material-icons-outlined text-green">shopping_cart</span>
+					</div>
+					<span class="text-primary font-weight-bold">88</span>
+				</div>
+
+				<div class="card">
+					<div class="card-inner">
+						<p class="primary">INVENTORY ALERTS</p>
+						<span class="material-icons-outlined text-red">notification_important</span>
+					</div>
+					<span class="text-primary font-weight-bold">99</span>
+				</div>
+			</div>
+
+			<div class="charts">
+				<div class="charts-card">
+					<p class="chart-title">Top 10 Products</p>
+					<div id="bar-chart"></div>
+				</div>
+				<div class="charts-card">
+					<p class="chart-title">Purchases and Salses</p>
+					<div id="area-chart"></div>
+				</div>
+			</div>
+		</main>
+		<!-- END OF MAIN Design -->
+	</div>
+
+	<!-- Scripts -->
+	<!-- ApexCharts -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/5.3.4/apexcharts.min.js"></script>
+	<!-- <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script> -->
+	<!-- Custom Js -->
+	<script src="assets/js/script.js"></script>
+</body>
+</html>
